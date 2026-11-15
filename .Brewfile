@@ -5,11 +5,11 @@ brew "btop"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
 # Container runtimes on MacOS (and Linux) with minimal setup
-brew "colima"
+# brew "colima"
 # Pack, ship and run any application as a lightweight container
-brew "docker"
+# brew "docker"
 # Isolated development environments using Docker
-brew "docker-compose"
+# brew "docker-compose"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
@@ -38,6 +38,8 @@ brew "jj"
 brew "lazygit"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
+# Tool for managing OCI containers and pods
+brew "podman"
 # PDF rendering library (based on the xpdf-3.0 code base)
 # brew "poppler"
 # Interpreted, interactive, object-oriented programming language
