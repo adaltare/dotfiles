@@ -1,4 +1,4 @@
-theme = "gruvbox-material"
+theme = "onedark"
 
 [editor]
   auto-save = true

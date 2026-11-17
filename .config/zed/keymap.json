@@ -414,6 +414,12 @@
     },
   },
   {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-:": "terminal_panel::Toggle",
+    },
+  },
+  {
     "bindings": {
       "cmd-shift-c": "collab_panel::ToggleFocus",
     },
@@ -1010,13 +1016,55 @@
   {
     "context": "GitPanel && ChangesList && !GitBranchSelector && !GitRepositorySelector",
     "bindings": {
-      "c": "git_panel::FocusEditor"
-    }
+      "c": "git_panel::FocusEditor",
+    },
   },
   {
     "context": "GitPanel && ChangesList && !GitBranchSelector && !GitRepositorySelector",
     "unbind": {
-      "i": "git_panel::FocusEditor"
+      "i": "git_panel::FocusEditor",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-f": "text_finder::Toggle",
+    },
+  },
+  {
+    "context": "BufferSearchBar",
+    "unbind": {
+      "alt-cmd-f": "text_finder::Toggle",
+    },
+  },
+  {
+    "context": "Editor && mode == full",
+    "unbind": {
+      "alt-cmd-f": "text_finder::Toggle",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-shift-f": "pane::DeploySearch",
+    },
+  },
+  {
+    "context": "ProjectSearchBar",
+    "unbind": {
+      "cmd-shift-f": "search::FocusSearch",
+    },
+  },
+  {
+    "context": "Pane && InvalidItem",
+    "bindings": {
+      "enter": "workspace::OpenWithSystem"
+    }
+  },
+  {
+    "context": "InvalidBuffer",
+    "unbind": {
+      "ctrl-shift-enter": "workspace::OpenWithSystem"
     }
   }
 ]
