@@ -91,14 +91,14 @@
   },
   "git_panel": {
     "group_by": "staging",
-    "dock": "left",
+    "dock": "right",
     "entry_primary_click_action": "view_file",
     "file_icons": false,
     "default_width": 300.0,
     "scrollbar": {
       "show": "auto",
     },
-    "tree_view": false,
+    "tree_view": true,
     "status_style": "icon",
   },
   "status_bar": {
@@ -150,7 +150,7 @@
     "scrollbar": {
       "show": "auto",
     },
-    "dock": "left",
+    "dock": "right",
     "button": true,
     "auto_open": {
       "on_create": false,
@@ -183,7 +183,7 @@
   "outline_panel": {
     "file_icons": true,
     "button": true,
-    "dock": "left",
+    "dock": "right",
   },
   "show_edit_predictions": false,
   "agent": {
@@ -194,7 +194,7 @@
     "default_width": 600.0,
     "limit_content_width": true,
     "threads_sidebar": {
-      "position": "right",
+      "position": "left",
     },
     "tool_permissions": {
       "default": "allow",
@@ -231,7 +231,7 @@
     "expand_terminal_card": false,
     "terminal_init_command": "",
     "show_turn_stats": true,
-    "dock": "right",
+    "dock": "left",
     "inline_assistant_model": {
       "provider": "openai",
       "model": "gpt-5.6-luna",
@@ -244,7 +244,7 @@
       "model": "gpt-5.6-terra",
     },
   },
-  "theme": "Ayu Dark",
+  "theme": "Gruvbox Dark",
   "tabs": {
     "file_icons": true,
     "show_diagnostics": "off",

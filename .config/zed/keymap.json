@@ -7,6 +7,12 @@
 // from the command palette.
 [
   {
+    "context": "Editor && extension == typ",
+    "bindings": {
+      "cmd-r": ["task::Spawn", { "task_name": "Typst: Compile and Open PDF" }],
+    },
+  },
+  {
     "bindings": {
       "ctrl-f": "workspace::ToggleZoom",
     },
@@ -1058,13 +1064,43 @@
   {
     "context": "Pane && InvalidItem",
     "bindings": {
-      "enter": "workspace::OpenWithSystem"
-    }
+      "enter": "workspace::OpenWithSystem",
+    },
   },
   {
     "context": "InvalidBuffer",
     "unbind": {
-      "ctrl-shift-enter": "workspace::OpenWithSystem"
-    }
-  }
+      "ctrl-shift-enter": "workspace::OpenWithSystem",
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "shift-enter": ["terminal::SendText", "\u001b\r"],
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-/": "multi_workspace::ToggleWorkspaceSidebar",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "alt-cmd-j": "multi_workspace::ToggleWorkspaceSidebar",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "cmd-/": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
 ]
