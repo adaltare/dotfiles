@@ -25,7 +25,6 @@
     "enabled": true,
   },
   "markdown_preview": {
-    "open_markdown_files_in_preview": true,
     "font_size": 15.0,
   },
   "when_closing_with_no_tabs": "close_window",
