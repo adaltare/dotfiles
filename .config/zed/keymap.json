@@ -1103,4 +1103,16 @@
       ],
     },
   },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "space": "project_panel::QuickLook"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "unbind": {
+      "cmd-y": "project_panel::QuickLook"
+    }
+  }
 ]
